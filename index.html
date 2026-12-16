@@ -46,11 +46,16 @@ header{background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeAAAAA8CAIA
 .pas{position:relative;margin:-36px -24px 0;padding:36px 24px 22px}.pas .bialy{position:absolute;inset:0;width:100%;height:100%}.pas .logo{position:relative;margin:0 auto}header h1{margin-top:20px}
 /* tekst poza linkiem: odwiedzony link nie zmienia odcienia */
 .row{position:relative}.row a{position:absolute;inset:0}
+/* przycisk i okienko udostępniania */
+.dalej{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;min-height:52px;margin-top:12px;border:1.5px solid #e3b32f;border-radius:8px;background:none;color:#6b4f0c;font:500 17px Outfit,system-ui,sans-serif;cursor:pointer}
+.menu{margin:auto;width:min(340px,calc(100vw - 40px));padding:20px;border:0;border-radius:16px;background:#fff;color:#1f1e19;box-shadow:0 16px 60px #0005}.menu::backdrop{background:#0008}
+.menu h2{font-size:20px;font-weight:600;margin-bottom:8px}.menu a,.menu button{display:flex;align-items:center;gap:14px;width:100%;min-height:52px;padding:0 4px;border:0;border-bottom:1px solid #eae8df;background:none;color:inherit;font:400 17px Outfit,system-ui,sans-serif;cursor:pointer}.menu svg{color:#8a6510}
+.menu .x{justify-content:center;border:0;min-height:44px;margin-top:8px;font-weight:500}.menu [hidden]{display:none}
 </style>
 <script>
 // Wizytówka jest zawsze jasna. Wyjątek: Samsung Internet sam przyciemnia strony, więc dostaje dopasowany ciemny wygląd.
 document.write(/SamsungBrowser/.test(navigator.userAgent)
-?'<meta name="color-scheme" content="light dark"><style>html{color-scheme:light dark;background:none}@media(prefers-color-scheme:dark){body,main,header::before{background:#1c1b19}body,h1{color:#f3f1ea}header p{color:#c4c0b4}.area,.qr{color:#e6bd4f!important}.quick a{background:#2a2824;border-color:#57491f;box-shadow:none}.add{color:#1f1e19}.row{border-color:#38352e}.row small{color:#aaa698}.i{background:#312a15;color:#e6bd4f}:focus-visible{outline-color:#f3f1ea}}@media(prefers-color-scheme:dark) and (min-width:560px){body{background:#100f0e}main{box-shadow:none}}</style>'
+?'<meta name="color-scheme" content="light dark"><style>html{color-scheme:light dark;background:none}@media(prefers-color-scheme:dark){body,main,header::before{background:#1c1b19}body,h1{color:#f3f1ea}header p{color:#c4c0b4}.area,.qr{color:#e6bd4f!important}.quick a{background:#2a2824;border-color:#57491f;box-shadow:none}.add{color:#1f1e19}.row{border-color:#38352e}.row small{color:#aaa698}.i{background:#312a15;color:#e6bd4f}.dalej{color:#e6bd4f}.menu{background:#2a2824;color:#f3f1ea}.menu a,.menu button{border-color:#45413a}.menu svg{color:#e6bd4f}:focus-visible{outline-color:#f3f1ea}}@media(prefers-color-scheme:dark) and (min-width:560px){body{background:#100f0e}main{box-shadow:none}}</style>'
 :'<meta name="color-scheme" content="only light"><style>html{color-scheme:only light}</style>');
 </script>
 </head>
@@ -59,11 +64,40 @@ document.write(/SamsungBrowser/.test(navigator.userAgent)
 <header><div class="pas"><img class="bialy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeAAAAA8CAIAAAAxPf4iAAABFUlEQVR4Ae3BMQEAAAjAIO0fetbwALYaAP7ZagD4Z6sB4J+tBoB/thoA/tlqAPhnqwHgn60GgH+2GgD+2WoA+GerAeCfrQaAf7YaAP7ZagD4Z6sB4J+tBoB/thoA/tlqAPhnqwHgn60GgH+2GgD+2WoA+GerAeCfrQaAf7YaAP7ZagD4Z6sB4J+tBoB/thoA/tlqAPhnqwHgn60GgH+2GgD+2WoA+GerAeCfrQaAf7YaAP7ZagD4Z6sB4J+tBoB/thoA/tlqAPhnqwHgn60GgH+2GgD+2WoA+GerAeCfrQaAf7YaAP7ZagD4Z6sB4J+tBoB/thoA/tlqAPhnqwHgn60GgH+2GgD+2WoA+GerAeCfrQaAfw4xu7OJhsWrcQAAAABJRU5ErkJggg==" alt=""><img class="logo" src="logo.png" width="2042" height="1082" alt="immo – wycena nieruchomości"></div><h1>Klaudia Żłobińska</h1><p>Asystentka Rzeczoznawcy Majątkowego</p><p class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Wrocław</p></header>
 <nav class="quick" aria-label="Szybki kontakt"><a href="tel:+48573878020" aria-label="Zadzwoń"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7A2 2 0 0 1 22 16.900z"/></svg></a><a href="mailto:klaudia.immo@gmail.com" aria-label="Napisz e-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a></nav>
 <div class="body"><a class="add" href="kontakt.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>Dodaj kontakt</a>
+<button type="button" class="dalej" id="dalej"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Prześlij wizytówkę dalej</button>
 <div class="list"><div class="row"><span class="i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7A2 2 0 0 1 22 16.900z"/></svg></span><span><small>Telefon</small>+48 573 878 020</span><a href="tel:+48573878020" aria-label="Telefon: +48 573 878 020"></a></div>
 <div class="row"><span class="i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>E-mail</small>klaudia.immo@gmail.com</span><a href="mailto:klaudia.immo@gmail.com" aria-label="E-mail: klaudia.immo@gmail.com"></a></div>
 <div class="row"><span class="i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg></span><span><small>Strona internetowa</small>nieruchomosciimmo.pl</span><a href="http://nieruchomosciimmo.pl/" aria-label="Strona internetowa: nieruchomosciimmo.pl"></a></div>
 </div>
 <a class="qr" href="qr.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-7v-3M18 18h.01"/></svg>Pokaż kod QR</a></div>
 </main>
+<dialog class="menu" id="menu" aria-labelledby="mt"><h2 id="mt">Prześlij wizytówkę</h2>
+<a id="m-wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.600 7.400L3 21l2.100-5.400A8.500 8.500 0 1 1 21 11.500z"/></svg>WhatsApp</a>
+<a id="m-gm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Gmail</a>
+<a id="m-em"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Inna poczta</a>
+<a id="m-sms" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>SMS</a>
+<button type="button" id="m-cp"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Kopiuj link</span></button>
+<button type="button" class="x" id="m-x">Zamknij</button></dialog>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},m=$("menu"),url=new URL("./",location.href).href,
+      t="Wizytówka: Klaudia Żłobińska, Asystentka Rzeczoznawcy Majątkowego",e=encodeURIComponent,dotyk=matchMedia("(pointer:coarse)").matches;
+  $("m-wa").href="https://wa.me/?text="+e(t+"\n"+url);
+  $("m-gm").href="https://mail.google.com/mail/?view=cm&fs=1&su="+e(t)+"&body="+e(url);
+  $("m-em").href="mailto:?subject="+e(t)+"&body="+e(url);
+  $("m-sms").href="sms:?&body="+e(t+" "+url);$("m-sms").hidden=!dotyk;
+  // Telefon: systemowe menu ze wszystkimi aplikacjami. Komputer lub brak menu: własne okienko.
+  $("dalej").onclick=async function(){
+    if(dotyk&&navigator.share){try{await navigator.share({title:t,url:url});return}catch(x){if(x.name==="AbortError")return}}
+    $("m-cp").lastChild.textContent="Kopiuj link";m.showModal();
+  };
+  $("m-cp").onclick=async function(){
+    var ok;try{await navigator.clipboard.writeText(url);ok=true}catch(x){}
+    this.lastChild.textContent=ok?"Link skopiowany":url.replace(/^https?:\/\//,"");
+  };
+  $("m-x").onclick=function(){m.close()};
+  m.onclick=function(x){if(x.target===m){var r=m.getBoundingClientRect();if(x.clientX<r.left||x.clientX>r.right||x.clientY<r.top||x.clientY>r.bottom)m.close()}};
+})();
+</script>
 </body>
 </html>
