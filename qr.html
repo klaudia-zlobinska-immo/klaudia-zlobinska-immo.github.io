@@ -28,7 +28,7 @@ main{padding:40px 24px;text-align:center}h1{font-size:26px}p{margin-top:8px;colo
 </head>
 <body>
 <main><h1>Klaudia Żłobińska</h1><p>Zeskanuj aparatem telefonu</p>
-<div id="q" role="img" aria-label="Kod QR prowadzący do wizytówki"></div><p id="u"></p>
+<div id="q" role="img" aria-label="Kod QR prowadzący do wizytówki"></div>
 <div class="b"><a id="png" download="kod-qr.png">Pobierz PNG</a><a id="svg" download="kod-qr.svg">Pobierz SVG</a></div>
 <a class="back" id="back">Wróć do wizytówki</a></main>
 <script src="qrcode.js"></script>
@@ -42,7 +42,6 @@ function draw(){
   for(var r=0;r<n;r++)for(var i=0;i<n;i++)if(q.isDark(r,i)){d+="M"+(i+m)+" "+(r+m)+"h1v1h-1z";x.fillRect((i+m)*k,(r+m)*k,k,k)}
   var svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+s+" "+s+'" shape-rendering="crispEdges"><rect width="'+s+'" height="'+s+'" fill="#fff"/><path fill="#1f1e19" d="'+d+'"/></svg>';
   document.getElementById("q").innerHTML=svg;
-  document.getElementById("u").textContent=url.href.replace(/^https?:\/\//,"");
   document.getElementById("png").href=c.toDataURL("image/png");
   document.getElementById("svg").href="data:image/svg+xml,"+encodeURIComponent(svg);
   document.getElementById("back").href="index.html";
